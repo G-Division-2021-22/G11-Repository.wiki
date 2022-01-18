@@ -15,3 +15,47 @@ Welcome to the G11-Repository wiki!
 | 9. | how should the machine design be ? | it should be good aesthetically | objective | 
 | 10.| any additional features required ? | it should be hygienic and eco friendly | objective |
 | 11.| any safety alert required ? | yes it should notify when there is a hand near | objective |
+
+
+# 1.2 Basic Survey And Requirements 
+| SLNO | observations from surveys | requirements |
+|------|---------------------------|--------------|
+| 1. | weight of machine | it should be easily portable and carryable |
+| 2. | cost | machine should be built within minimum budget of 1500 |
+| 3. | no of cups to be crushed | the machine should crush 2 cups at once |
+| 4. | machine type | semi automatic |
+
+
+# 1.3 Identifying Clints Objectives 
+| SLNO | objectives |
+|------|------------|
+| 1. | machine should be semi automatic |
+| 2. | machine should be hygienic and ecofriendly |
+| 3. | machine should be user-friendly |
+| 4. | machine should have safety alert |
+| 5. | machine should be portable |
+| 6. | battery operated |
+
+
+# 1.4 Identify Constrains 
+| SLNO | constrains |
+|------|-----------|
+| 1. | cost under Rs.1500 | 
+| 2. | dimension of 1*1 feet |
+| 3. | 2 cups to be crushed at once |
+
+
+# 1.5 Establish Function
+| SLNO | function |
+|------|----------|
+| 1. | crush the cup |
+| 2. | storage for crushed cups |
+| 3. | indication after crushing |
+
+
+
+
+
+
+
+
