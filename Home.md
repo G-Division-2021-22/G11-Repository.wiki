@@ -36,7 +36,7 @@ Welcome to the G11-Repository wiki!
 | 5. | machine should be portable |
 | 6. | battery operated | 
 
-# 1.1 problem definition version 1.1
+# problem definition version 1.1
 Design a semi automatic paper cup crushing machine, such that it should be portable, user friendly, the dimension of machine should be 1*1 feet 
 machine should also be battery operated so that it can work in absence of electricity.
 
@@ -47,6 +47,8 @@ machine should also be battery operated so that it can work in absence of electr
 | 2. | dimension of 1*1 feet |
 | 3. | 2 cups to be crushed at once |
 
+# problem definition version 1.2 
+Design a semi automatic cup crushing machine which is able to do accurate and hygienic crushing process, it should be portable, user friendly, the dimension of machine should be 1*1 feet machine should also be battery operated so that it can work in absence of electricity, it should be made under a cost of Rs 1500 and should crush 2 cups at once.
 
 # 1.5 Establish Function
 | SLNO | function |
@@ -54,6 +56,9 @@ machine should also be battery operated so that it can work in absence of electr
 | 1. | crush the cup |
 | 2. | storage for crushed cups |
 | 3. | indication after crushing |
+
+# problem definition version 1.3
+Design a semi automatic cup crushing machine which is able to do accurate and hygienic crushing process, it should be portable, user friendly, the dimension of machine should be 1*1 feet machine should also be battery operated so that it can work in absence of electricity, it should be made under a cost of Rs 1500 and should crush 2 cups at once, should have storage for crushed cups and should indicate after crushing.
 
 
 
