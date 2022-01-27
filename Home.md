@@ -34,8 +34,11 @@ Welcome to the G11-Repository wiki!
 | 3. | machine should be user-friendly |
 | 4. | machine should have safety alert |
 | 5. | machine should be portable |
-| 6. | battery operated |
+| 6. | battery operated | 
 
+# 1.1 problem definition version 1.1
+Design a semi automatic paper cup crushing machine, such that it should be portable, user friendly, the dimension of machine should be 1*1 feet 
+machine should also be battery operated so that it can work in absence of electricity.
 
 # 1.4 Identify Constrains 
 | SLNO | constrains |
