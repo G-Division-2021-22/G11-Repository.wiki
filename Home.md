@@ -26,7 +26,7 @@ Welcome to the G11-Repository wiki!
 | 4. | machine type | semi automatic |
 
 
-# 1.3 Identifying Clints Objectives 
+# 1.3 Identifying Clients Objectives 
 | SLNO | objectives |
 |------|------------|
 | 1. | machine should be semi automatic |
