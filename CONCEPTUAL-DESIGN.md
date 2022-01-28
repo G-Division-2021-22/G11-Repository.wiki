@@ -1,14 +1,17 @@
-C
-
-
-
-
-
 
 # FUNCTION TREE
  ### Fig: FUNCTION TREE
 
 ![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/function%20tree.jpg?raw=true)
+
+# FUNCTION CLUSTERING
+
+
+
+
+
+# SUBSYSTEMS
+
 
 
 # PUGH CHART
@@ -28,3 +31,7 @@ C
 |+ SCORE|                                                 |
 |- SCORE|                                                 |
 |TOTAL|                                                   |
+
+# CONCEPT DESIGN
+## Figure Designed by Rishi M
+
