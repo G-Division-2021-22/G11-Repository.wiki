@@ -3,7 +3,7 @@
  ### Fig: FUNCTION TREE
 
 ![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/function%20tree.jpg?raw=true)
-
+![function Tree](https://user-images.githubusercontent.com/97503694/151596284-2300ca96-caae-46ed-9736-a6f9503cadb6.jpg)
 # FUNCTION CLUSTERING
 
 
