@@ -2,31 +2,34 @@ Welcome to the G11-Repository wiki!
 # 1. PROBLEM DEFINATION 
 ## NEED STATEMENT:
 #### A CANTEEN IS PLANNING TO DISPOSE ITS USED CUPS TO A DISPOSAL UNITS BY CRUSHING THE CUPS AND MINIMISING THE SIZE OF CUPS DURING TRANSPORTATION. AND IS DEMADING FOR AUTOMATIC CUP CRUSHER MACHINE.
-|SL.NO|QUESTIONS|ANSWER|OBJECTIVE/FUNCTION/CONSTRAIN|
+### Table: Question and answer
+|SL.NO|QUESTIONS|ANSWER|OBJECTIVE/FUNCTION/CONSTRAINT|
 |-----|---------|------|----------------------------|
-| 1. | Should machine be automatic or manual? | the machine should be semi-automatic| objective | 
-| 2. | Should machine be fixed or portable? | it should be portable | objective |
-| 3. | What is your budget? | under Rs.1500 | constrain | 
-| 4. | What is the dimension of the machine ? | 1*1 feet | constrain | 
-| 5. | How many cups should it crush at a time ? | it should crush 2 cups at a time | constrain |
-| 6. | Should it contain storage for crushed cups ? | yes, it should | function |
-| 7. | Should it indicate after crushing ? | yes, it should indicate after crushing | function |
-| 8. | How should it operate ? | it should operate on battery as well as electricity | objective |  
-| 9. | How should the machine design be ? | it should be good aesthetically | objective | 
-| 10.| Any additional features required ? | it should be hygienic and eco friendly | objective |
-| 11.| Any safety alert required ? | yes it should notify when there is a hand near | objective |
+| 1. | Should machine be automatic or manual? | The machine should be semi-automatic| objective | 
+| 2. | Should machine be fixed or portable? | It should be portable | objective |
+| 3. | What is your budget? | under Rs.1500 | Constraint | 
+| 4. | What is the dimension of the machine ? | 2*2*2 feet | constraint | 
+| 5. | How many cups should it crush at a time ? | It should crush 1cup at a time | constraint |
+| 6. | Should it contain storage for crushed cups ? | Yes, it should | function |
+| 7. | Should it indicate after crushing ? | Yes, it should indicate after crushing | function |
+| 8. | How should it operate ? | It should operate on battery as well as electricity | objective |  
+| 9. | How should the machine design be ? | It should be good aesthetically | objective | 
+| 10.| Any additional features required ? | It should be hygienic and eco friendly | objective |
+| 11.| Any safety alert required ? | Yes it should notify when there is a hand near | objective |
 
 
 # 1.2 Basic Survey And Requirements 
-| SLNO | observations from surveys | requirements |
+### Table: Observation and basic survey
+| SLNO | Observations from surveys | Requirements |
 |------|---------------------------|--------------|
-| 1. | Weight of machine | it should be easily portable and carryable |
-| 2. | Cost | machine should be built within minimum budget of 1500 |
-| 3. | No of cups to be crushed | the machine should crush 2 cups at once |
-| 4. | Machine type | semi automatic |
+| 1. | Weight of machine | It should be easily portable and carryable |
+| 2. | Cost | Machine should be built within minimum budget of 1500 |
+| 3. | No of cups to be crushed | The machine should crush 2 cups at once |
+| 4. | Machine type | Semi automatic |
 
 
 # 1.3 Identifying Clients Objectives 
+### Table: Objectives table 
 | SLNO | objectives |
 |------|------------|
 | 1. | Machine should be semi automatic |
@@ -40,8 +43,9 @@ Welcome to the G11-Repository wiki!
 Design a semi automatic paper cup crushing machine, such that it should be portable, user friendly, the dimension of machine should be 1*1 feet 
 machine should also be battery operated so that it can work in absence of electricity.
 
-# 1.4 Identify Constraint
-| SLNO | constrains |
+# 1.4 Identify Constraints
+### Table: constraint table
+| SLNO | constraint |
 |------|-----------|
 | 1. | Cost under Rs.1500 | 
 | 2. | Dimension of 1*1 feet |
@@ -51,6 +55,7 @@ machine should also be battery operated so that it can work in absence of electr
 Design a semi automatic cup crushing machine which is able to do accurate and hygienic crushing process, it should be portable, user friendly, the dimension of machine should be 1*1 feet machine should also be battery operated so that it can work in absence of electricity, it should be made under a cost of Rs 1500 and should crush 2 cups at once.
 
 # 1.5 Establish Function
+### Table: Function table
 | SLNO | function |
 |------|----------|
 | 1. | Crush the cup |
