@@ -36,3 +36,6 @@
 ##  1. RISHI.M
 ![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/rishi%20design.jpg?raw=true)
 
+## 2. SUDEEP.K
+![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/sudeep%20design.jpg?raw=true)
+
