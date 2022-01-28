@@ -1,7 +1,18 @@
-# Function tree
+C
 
-#3.PUGH CHART.
-##  **_AUTOMATIC CUP CRUSHER MACHINE._**
+
+
+
+
+
+# FUNCTION TREE
+ ### Fig: FUNCTION TREE
+
+![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/function%20tree.jpg?raw=true)
+
+
+# PUGH CHART
+## PAPER CUP CRUSHER MACHINE
 |DESIGN OBJECTIVES|WEIGHTAGE|PRARTHANA|SUDEEP|RISHI|MUQSIT|
 |-----------------|---------|---------|------|-----|------|
 |1. ASTHETICS |                                           |
