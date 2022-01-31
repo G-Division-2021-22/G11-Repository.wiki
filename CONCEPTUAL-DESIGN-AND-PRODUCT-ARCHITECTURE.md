@@ -10,6 +10,10 @@
 
 
 # SUBSYSTEMS
+### 1. Cup Crushing unit 
+### 2.
+### 3. Interface Unit
+### 4. Casing
 
 
 
@@ -35,9 +39,10 @@
 # MORPHOLOGICAL CHART
 
 ![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/Capture.PNG?raw=true)
-# CONCEPT DESIGN
+
+# CONCEPT GENERATION
 ##  1. RISHI.M
-![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/rishi%20design.jpg?raw=true)
+![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/RISHI%20FINAL%20DESIGN.jpg?raw=true)
 
 ## 2. SUDEEP.K
 ![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/sudeep%20design.jpg?raw=true)
@@ -47,3 +52,8 @@
 
 ## 4. MOQUSIT 
 ![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/MOQUSIT%20DESIGN.jpg?raw=true)
+
+
+
+# DESIGN FINALISED 
+![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/RISHI%20FINAL%20DESIGN.jpg?raw=true)
