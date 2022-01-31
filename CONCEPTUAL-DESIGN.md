@@ -31,6 +31,10 @@
 |- SCORE|                                                 |
 |TOTAL|                                                   |
 
+
+# MORPHOLOGICAL CHART
+
+![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/Capture.PNG?raw=true)
 # CONCEPT DESIGN
 ##  1. RISHI.M
 ![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/rishi%20design.jpg?raw=true)
