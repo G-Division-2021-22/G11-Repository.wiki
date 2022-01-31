@@ -38,3 +38,5 @@
 ## 2. SUDEEP.K
 ![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/sudeep%20design.jpg?raw=true)
 
+## 3. PRARTHANA.K
+![WhatsApp Image 2022-01-31 at 8 56 25 PM](https://user-images.githubusercontent.com/97503694/151825193-4ba0d4b2-0e2f-4b51-9b68-a41077b7f851.jpeg)
