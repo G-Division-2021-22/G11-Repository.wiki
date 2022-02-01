@@ -62,8 +62,20 @@ Design a semi automatic cup crushing machine which is able to do accurate and hy
 |------|----------|
 | 1. | Crush the cup |
 | 2. | Storage for crushed cups |
-| 3. | Indication after crushing |
+| 3. | Indication after process completion |
 | 4.| Indication after storage area is full|
+| 5.| Sensors to stop the machine once the storage area is full|
+| 6.| Place the cup|
+| 7.| Safety alert|
+| 8.| Sense the cup|
+| 9.| Machine on/off|
+| 10.| Grip the cup|
+| 11.| Semi automatic |
+| 12.| Disposing of the crushed cup |
+| 13.| Portable |
+| 14.| Battery operated|
+
+
 
 # Problem definition version 1.3
 Design a semi automatic cup crushing machine which is able to do accurate and hygienic crushing process, it should be portable, user friendly, the dimension of machine should be 2*2*2 feet machine should also be battery operated so that it can work in absence of electricity, it should be made under a cost of Rs 1500 and should crush 2 cups at once, should have storage for crushed cups and should indicate after crushing.
