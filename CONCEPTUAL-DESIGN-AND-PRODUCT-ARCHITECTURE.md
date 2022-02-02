@@ -16,6 +16,21 @@
 ### 4. Casing
 
 
+# CONCEPT GENERATION
+##  1. RISHI.M
+![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/RISHI%20FINAL%20DESIGN.jpg?raw=true)
+
+## 2. SUDEEP.K
+![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/sudeep%20design.jpg?raw=true)
+
+## 3. PRARTHANA.K
+![WhatsApp Image 2022-01-31 at 8 56 25 PM](https://user-images.githubusercontent.com/97503694/151825193-4ba0d4b2-0e2f-4b51-9b68-a41077b7f851.jpeg)
+
+## 4. MOQUSIT 
+![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/MOQUSIT%20DESIGN.jpg?raw=true)
+
+
+
 
 # PUGH CHART
 ## PAPER CUP CRUSHER MACHINE
@@ -35,25 +50,13 @@
 |- SCORE|                                                 |
 |TOTAL|                                                   |
 
+# DESIGN FINALISED 
+![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/RISHI%20FINAL%20DESIGN.jpg?raw=true)
+
+
+
 
 # MORPHOLOGICAL CHART
 
 ![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/Capture.PNG?raw=true)
 
-# CONCEPT GENERATION
-##  1. RISHI.M
-![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/RISHI%20FINAL%20DESIGN.jpg?raw=true)
-
-## 2. SUDEEP.K
-![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/sudeep%20design.jpg?raw=true)
-
-## 3. PRARTHANA.K
-![WhatsApp Image 2022-01-31 at 8 56 25 PM](https://user-images.githubusercontent.com/97503694/151825193-4ba0d4b2-0e2f-4b51-9b68-a41077b7f851.jpeg)
-
-## 4. MOQUSIT 
-![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/MOQUSIT%20DESIGN.jpg?raw=true)
-
-
-
-# DESIGN FINALISED 
-![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/RISHI%20FINAL%20DESIGN.jpg?raw=true)
