@@ -8,7 +8,7 @@ Welcome to the G11-Repository wiki!
 | 1. | Should machine be automatic or manual? | The machine should be semi-automatic| objective | 
 | 2. | Should machine be fixed or portable? | It should be portable | objective |
 | 3. | What is your budget? | under Rs.1500 | Constraint | 
-| 4. | What is the dimension of the machine ? | 2*2*2 feet | constraint | 
+| 4. | What is the dimension of the machine ? | 2.2.2 feet | constraint | 
 | 5. | How many cups should it crush at a time ? | It should crush 1 cup at a time | constraint |
 | 6. | Should it contain storage for crushed cups ? | Yes, it should | function |
 | 7. | Should it indicate after crushing ? | Yes, it should indicate after crushing | function |
@@ -42,7 +42,7 @@ Welcome to the G11-Repository wiki!
 | 6. | Battery operated | 
 
 # Problem definition version 1.1
-Design a semi automatic paper cup crushing machine, such that it should be portable, user friendly, the dimension of machine should be 2*2*2 feet 
+Design a semi automatic paper cup crushing machine, such that it should be portable, user friendly, the dimension of machine should be 2.2.2 feet 
 machine should also be battery operated so that it can work in absence of electricity.
 
 # 1.4 Identify Constraints
@@ -50,11 +50,11 @@ machine should also be battery operated so that it can work in absence of electr
 | SLNO | constraint |
 |------|-----------|
 | 1. | Cost under Rs.1500 | 
-| 2. | Dimension of 2*2*2|
+| 2. | Dimension of 2.2.2|
 | 3. | 1 cup to be crushed at once |
 
 # Problem definition version 1.2 
-Design a semi automatic cup crushing machine which is able to do accurate and hygienic crushing process, it should be portable, user friendly, the dimension of machine should be 2*2*2 feet machine should also be battery operated so that it can work in absence of electricity, it should be made under a cost of Rs 1500 and should crush 1cup at once.
+Design a semi automatic cup crushing machine which is able to do accurate and hygienic crushing process, it should be portable, user friendly, the dimension of machine should be 2.2.2 feet machine should also be battery operated so that it can work in absence of electricity, it should be made under a cost of Rs 2000 and should crush 1cup at once.
 
 # 1.5 Establish Function
 ### Table 1.5 : Function table
@@ -78,11 +78,11 @@ Design a semi automatic cup crushing machine which is able to do accurate and hy
 
 
 # Problem definition version 1.3
-Design a semi automatic cup crushing machine which is able to do accurate and hygienic crushing process, it should be portable, user friendly, the dimension of machine should be 2*2*2 feet machine should also be battery operated so that it can work in absence of electricity, it should be made under a cost of Rs 1500 and should crush 2 cups at once, should have storage for crushed cups and should indicate after crushing.
+Design a semi automatic cup crushing machine which is able to do accurate and hygienic crushing process, it should be portable, user friendly, the dimension of machine should be 2.2.2 feet machine should also be battery operated so that it can work in absence of electricity, it should be made under a cost of Rs 1500 and should crush 2 cups at once, should have storage for crushed cups and should indicate after crushing.
 
 
 # Problem definition version 1.4 
-Design a semi automatic paper crushing machine with all safety measures. The machine should be portable and user friendly with a dimension of 2*2*2 feet
+Design a semi automatic paper crushing machine with all safety measures. The machine should be portable and user friendly with a dimension of 2.2.2 feet
 which be operated with battery as well as power supply continuously for 2 hours. The machine should crush one paper cup at a time and also the budget should not exceed more than Rs 1500. 
 
 
