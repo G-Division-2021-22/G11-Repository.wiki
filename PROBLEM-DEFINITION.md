@@ -40,6 +40,8 @@ Welcome to the G11-Repository wiki!
 | 4. | Machine should have safety alert |
 | 5. | Machine should be portable |
 | 6. | Battery operated | 
+| 7.| Machine should work continuously for 2hrs |
+| 8.| Machine should crush paper cup |
 
 # Problem definition version 1.1
 Design a semi automatic paper cup crushing machine, such that it should be portable, user friendly, the dimension of machine should be 2X2X2 feet 
