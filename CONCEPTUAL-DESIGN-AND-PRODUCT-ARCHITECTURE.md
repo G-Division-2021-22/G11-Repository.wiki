@@ -33,19 +33,19 @@
 ## PAPER CUP CRUSHER MACHINE
 |DESIGN OBJECTIVES|WEIGHTAGE|PRARTHANA|SUDEEP|RISHI|MUQSIT|
 |-----------------|---------|---------|------|-----|------|
-|1. ASTHETICS| 5 |  + |   - |  Datum |  - |
-|2. COST| 7 |       -  |  - |  Datum | +|
-|3. SAFETY| 10 |    ++ |   - |   Datum | - | 
+|1. ASTHETICS| 5 |  + |   +|  Datum |  - |
+|2. COST|6|-|  - |  Datum |-|
+|3. SAFETY| 7|    + |   - |   Datum | + | 
 |4. MAINTENANCE| 8 | + | + |   Datum   | - | 
-|5. SEMI AUTOMATIC| 8 | + | - |  Datum | - |   
-|6. OPERATE ON BATTERY AS WELL AS ELECTRICITY| 9 | + | - | Datum | + |
+|5. SEMI AUTOMATIC| 8 | + | - |  Datum | + |   
+|6. OPERATE ON BATTERY AS WELL AS ELECTRICITY| 7 | + | + | Datum | + |
 |7. PORTABLE|   9 | + | + |    Datum |  + |               
-|8. POWER CONSUMPTION| 6 | + | -|  Datum | - |                     
-|9. DESIGN COMPLEXITY| 5 | - | +|  Datum | - |                      
+|8. POWER CONSUMPTION| 6 | -| -|  Datum | - |                     
+|9. DESIGN COMPLEXITY| 6 | ++ | +|  Datum | + |                      
 |10. USER FRIENDLINESS| 9 | + | +|   Datum | + |                       
-|+ SCORE|   |  +74 |  +31 |  0|        +34 |                                 
-|- SCORE|   |  -12 |   -20 |  0 |     -12 |                                 
-|TOTAL|     |  62  |    11 |   0 |      22 |                             
+|+ SCORE|   |  +71 |  +59 |  0|        +46|                                 
+|- SCORE|   |  -12 |   -27 |  0 |     -25 |                                 
+|TOTAL|     |  59  |    32 |   0 |      21 |                             
 
 # DESIGN FINALISED
 ![WhatsApp Image 2022-02-02 at 10 44 08 PM](https://user-images.githubusercontent.com/97503694/152205204-1d8db9a4-4662-4b34-8a18-52256d070ad4.jpeg)
