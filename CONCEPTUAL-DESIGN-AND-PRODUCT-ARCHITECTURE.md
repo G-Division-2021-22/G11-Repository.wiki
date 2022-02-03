@@ -4,7 +4,7 @@
 
 ![function Tree](https://user-images.githubusercontent.com/97503694/151596284-2300ca96-caae-46ed-9736-a6f9503cadb6.jpg)
 # FUNCTION CLUSTERING
-![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/FT.jpg?raw=true)
+![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/SUDEEP%20FUNCTION%20TREE.png?raw=true)
 
 # SUBSYSTEMS IDENTIFIED
 ### 1. Cup Crushing unit 
