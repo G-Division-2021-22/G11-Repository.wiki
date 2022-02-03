@@ -33,7 +33,7 @@
 ## PAPER CUP CRUSHER MACHINE
 |DESIGN OBJECTIVES|WEIGHTAGE|PRARTHANA|SUDEEP|RISHI|MUQSIT|
 |-----------------|---------|---------|------|-----|------|
-|1. ASTHETICS| 5 |  ++ |   - |  Datum |  - |
+|1. ASTHETICS| 5 |  + |   - |  Datum |  - |
 |2. COST| 7 |       -  |  - |  Datum | +|
 |3. SAFETY| 10 |    ++ |   - |   Datum | - | 
 |4. MAINTENANCE| 8 | + | + |   Datum   | - | 
