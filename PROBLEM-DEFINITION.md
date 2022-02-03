@@ -25,7 +25,7 @@ Welcome to the G11-Repository wiki!
 | SLNO | Observations from surveys | Requirements |
 |------|---------------------------|--------------|
 | 1. | Weight of machine | It should be easily portable and carryable |
-| 2. | Cost | Machine should be built within minimum budget of 1500 |
+| 2. | Cost | Machine should be built within minimum budget of 2000 |
 | 3. | No of cups to be crushed | The machine should crush 1 cup at once |
 | 4. | Machine type | Semi automatic |
 
