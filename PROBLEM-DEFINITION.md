@@ -51,7 +51,7 @@ machine should also be battery operated so that it can work in absence of electr
 ### Table 1.4: constraint table
 | SLNO | constraint |
 |------|-----------|
-| 1. | Cost under Rs.1500 | 
+| 1. | Cost under Rs.2000 | 
 | 2. | Dimension of 2X2X2|
 | 3. | 1 cup to be crushed at once |
 
