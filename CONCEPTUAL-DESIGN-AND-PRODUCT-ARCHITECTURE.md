@@ -50,6 +50,8 @@
 # DESIGN FINALISED
 ![WhatsApp Image 2022-02-02 at 10 44 08 PM](https://user-images.githubusercontent.com/97503694/152205204-1d8db9a4-4662-4b34-8a18-52256d070ad4.jpeg)
 
-# MORPHOLOGICAL CHART
+# MORPHOLOGICAL CHART 
+https://github.com/G-Division-2021-22/G11-Repository/blob/main/IMG_20220331_111047.jpg
+
 
 
