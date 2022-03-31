@@ -28,21 +28,21 @@
 
 # PUGH CHART
 ## PAPER CUP CRUSHER MACHINE
-|DESIGN OBJECTIVES|WEIGHTAGE|PRARTHANA|SUDEEP|REFERENCE|RISHI|MUQSIT|
+|DESIGN OBJECTIVES|WEIGHTAGE|PRARTHANA|SUDEEP|REFERENCE|MUQSIT|RISHI|
 |-----------------|---------|---------|------|---------|-----|------|
-|1. ASTHETICS     |   6     |    ++   |  +    | Datum   | +    |      |
-|2. COST          |   8     | +       |   +   | Datum   |  +   |      |
-|3. SAFETY        |   6     |   +     |  -    | Datum   |  -   |      |
-|4. MAINTENANCE   |   7     |   +     |   +   | Datum   |     |      |
-|5. SEMI AUTOMATIC|   8     |   +     |    +  | Datum   |     |      |
-|6. OPERATE ON BATTERY AS WELL AS ELECTRICITY|   5  |  +   |  + | Datum |    |    |
-|7. PORTABLE      |    8    |   +     |   +   | Datum   |     |      |
-|8. POWER CONSUMPTION|   6  |   +     |    -  | Datum   |     |      |
-|9. DESIGN COMPLEXITY|   7  |   -     |   +   | Datum   |     |      |
-|10. USER FRIENDLINESS|  9  |   +     |    -  | Datum   |     |      |      
-|+ SCORE|   |                                  
-|- SCORE|   |                                  
-|TOTAL|     |                             
+|1. ASTHETICS     |   6     |    +   |  -   | Datum   | +    |  -    |
+|2. COST          |   8     | +       |   +   | Datum   |  -   |  +    |
+|3. SAFETY        |   6     |   -    |  -    | Datum   |  +  |   +   |
+|4. MAINTENANCE   |   7     |   +     |   -  | Datum   |   +  |   +   |
+|5. SEMI AUTOMATIC|   8     |   +     |    +  | Datum   |  -   |  +    |
+|6. OPERATE ON BATTERY AS WELL AS ELECTRICITY|   4 |  +   |  + | Datum |  -  |  -  |
+|7. PORTABLE      |    8    |   -    |   +   | Datum   |  +   |  +    |
+|8. POWER CONSUMPTION|   6  |   -    |    + | Datum   |   +  |   -   |
+|9. DESIGN COMPLEXITY|   9 |   -     |   -  | Datum   |  -   |   +   |
+|10. USER FRIENDLINESS|  9  |   +     |    + | Datum   |  +   |  +    |      
+|+ SCORE|   |  42   |  39   |  0   |  46|   55|              
+|- SCORE|   |  -29  |  -28  |   0  | -25 | -17|                  
+|TOTAL|   |71  | 13 |9 |  0 |  21 |  38 |                      
 
 # DESIGN FINALISED
 ![https://github.com/G-Division-2021-22/G11-Repository/blob/main/model.jpg?raw=true](https://github.com/G-Division-2021-22/G11-Repository/blob/main/model.jpg?raw=true)
