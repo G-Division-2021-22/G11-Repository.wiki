@@ -7,8 +7,8 @@ Welcome to the G11-Repository wiki!
 |-----|---------|------|----------------------------|
 | 1. | Should machine be automatic or manual? | The machine should be semi-automatic| Objective | 
 | 2. | Should machine be fixed or portable? | It should be portable | Objective |
-| 3. | What is your budget? | under Rs.2000 | Constraint | 
-| 4. | What is the dimension of the machine ? | 2X2X2 feet | Constraint | 
+| 3. | What is your budget? | under Rs.3000 | Constraint | 
+| 4. | What is the dimension of the machine ? | 2 CUBIC feet | Constraint | 
 | 5. | How many cups should it crush at a time ? | It should crush 1 cup at a time | Constraint |
 | 6. | Should it contain storage for crushed cups ? | Yes, it should | Function |
 | 7. | Should it indicate after crushing ? | Yes, it should indicate after crushing | Function |
@@ -16,7 +16,7 @@ Welcome to the G11-Repository wiki!
 | 9. | How should the machine design be ? | It should be good aesthetically | Objective | 
 | 10.| Any additional features required ? | It should be hygienic and eco friendly | Objective |
 | 11.| Any safety alert required ? | Yes it  should notify when there is a hand near | Objective |
-| 12.| Which cup should the machine crush?(steel/paper/plastic)| It should crush paper cup| Objective|
+| 12.| Which cup should the machine crush?(steel/paper/plastic)| It should crush paper cup and plastic cup also| Objective|
 | 13.| How much time should the machine work continuously?| It should work for 2 hrs continuously| Objective |
 
 
@@ -25,7 +25,7 @@ Welcome to the G11-Repository wiki!
 | SLNO | Observations from surveys | Requirements |
 |------|---------------------------|--------------|
 | 1. | Weight of machine | It should be easily portable and carryable |
-| 2. | Cost | Machine should be built within minimum budget of 2000 |
+| 2. | Cost | Machine should be built within minimum budget of 3000 |
 | 3. | No of cups to be crushed | The machine should crush 1 cup at once |
 | 4. | Machine type | Semi automatic |
 
