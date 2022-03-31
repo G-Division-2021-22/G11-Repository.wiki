@@ -52,5 +52,4 @@
 
 # MORPHOLOGICAL CHART
 
-![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/Capture.PNG?raw=true)
 
