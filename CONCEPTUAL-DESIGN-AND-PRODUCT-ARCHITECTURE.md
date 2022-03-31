@@ -26,8 +26,6 @@
 ## 4. MUQSIT 
 ![https://github.com/G-Division-2021-22/G11-Repository/blob/main/model.jpg?raw=true](https://github.com/G-Division-2021-22/G11-Repository/blob/main/model.jpg?raw=true)
 
-
-
 # PUGH CHART
 ## PAPER CUP CRUSHER MACHINE
 |DESIGN OBJECTIVES|WEIGHTAGE|PRARTHANA|SUDEEP|REFERENCE|RISHI|MUQSIT|
@@ -47,8 +45,7 @@
 |TOTAL|     |                             
 
 # DESIGN FINALISED
-![WhatsApp Image 2022-02-02 at 10 44 08 PM](https://user-images.githubusercontent.com/97503694/152205204-1d8db9a4-4662-4b34-8a18-52256d070ad4.jpeg)
-
+![https://github.com/G-Division-2021-22/G11-Repository/blob/main/model.jpg?raw=true](https://github.com/G-Division-2021-22/G11-Repository/blob/main/model.jpg?raw=true)
 # MORPHOLOGICAL CHART 
 ![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/IMG_20220331_111047.jpg?raw=true)
 
