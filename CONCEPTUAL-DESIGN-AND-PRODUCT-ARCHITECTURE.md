@@ -42,7 +42,7 @@
 |10. USER FRIENDLINESS|  9  |   +     |    + | Datum   |  +   |  +    |      
 |+ SCORE|   |  42   |  39   |  0   |  46|   55|              
 |- SCORE|   |  -29  |  -28  |   0  | -25 | -17|                  
-|TOTAL|   |71  | 13 |9 |  0 |  21 |  38 |                      
+|TOTAL| 71  | 13 |9 |  0 |  21 |  38 |                      
 
 # DESIGN FINALISED
 ![https://github.com/G-Division-2021-22/G11-Repository/blob/main/model.jpg?raw=true](https://github.com/G-Division-2021-22/G11-Repository/blob/main/model.jpg?raw=true)
