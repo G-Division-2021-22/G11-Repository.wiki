@@ -14,7 +14,7 @@
 
 
 # CONCEPT GENERATION
-##  1. RISHI.M
+##  1. MUQSIT
 ![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/RISHI%20FINAL%20DESIGN.jpg?raw=true)
 
 ## 2. SUDEEP.K
@@ -23,7 +23,7 @@
 ## 3. PRARTHANA.K
 ![WhatsApp Image 2022-02-02 at 10 44 08 PM](https://user-images.githubusercontent.com/97503694/152205204-1d8db9a4-4662-4b34-8a18-52256d070ad4.jpeg)
 
-## 4. MUQSIT 
+## 4. RISHI.M
 ![https://github.com/G-Division-2021-22/G11-Repository/blob/main/model.jpg?raw=true](https://github.com/G-Division-2021-22/G11-Repository/blob/main/model.jpg?raw=true)
 
 # PUGH CHART
@@ -46,6 +46,15 @@
 
 # DESIGN FINALISED
 ![https://github.com/G-Division-2021-22/G11-Repository/blob/main/model.jpg?raw=true](https://github.com/G-Division-2021-22/G11-Repository/blob/main/model.jpg?raw=true)
+
+# 3D MODEL OF DESIGN
+![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/IMG_20220331_121510.jpg?raw=true)
+
+
+
+
+
+
 # MORPHOLOGICAL CHART 
 ![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/IMG_20220331_111047.jpg?raw=true)
 
