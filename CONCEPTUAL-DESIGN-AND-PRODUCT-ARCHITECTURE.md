@@ -47,11 +47,13 @@
 # DESIGN FINALISED
 ![https://github.com/G-Division-2021-22/G11-Repository/blob/main/model.jpg?raw=true](https://github.com/G-Division-2021-22/G11-Repository/blob/main/model.jpg?raw=true)
 
+
 # 3D MODEL OF DESIGN
 ![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/IMG_20220331_121510.jpg?raw=true)
 
 
-
+# CIRCUIT DIAGRAM
+![circuit diagram](https://user-images.githubusercontent.com/97503694/161042735-e554c6cc-faa9-4adf-8397-4ae1f3072c82.jpg)
 
 
 
