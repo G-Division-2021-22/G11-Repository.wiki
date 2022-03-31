@@ -41,7 +41,7 @@ Welcome to the G11-Repository wiki!
 | 5. | Machine should be portable |
 | 6. | Battery operated | 
 | 7.| Machine should work continuously for 2hrs |
-| 8.| Machine should crush paper cup |
+| 8.| Machine should crush paper / plastic cups |
 
 # Problem definition version 1.1
 Design a semi automatic paper cup crushing machine, such that it should be portable, user friendly, the dimension of machine should be 2X2X2 feet 
@@ -51,8 +51,8 @@ machine should also be battery operated so that it can work in absence of electr
 ### Table 1.4: constraint table
 | SLNO | constraint |
 |------|-----------|
-| 1. | Cost under Rs.2000 | 
-| 2. | Dimension of 2X2X2|
+| 1. | Cost under Rs.3000 | 
+| 2. | Dimension of 2 cubic feet|
 | 3. | 1 cup to be crushed at once |
 
 # Problem definition version 1.2 
