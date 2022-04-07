@@ -52,13 +52,23 @@
 ![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/IMG_20220331_121510.jpg?raw=true)
 
 
-# CIRCUIT DIAGRAM
+# CIRCUIT DIAGRAM 1
 ![circuit diagram](https://user-images.githubusercontent.com/97503694/161042735-e554c6cc-faa9-4adf-8397-4ae1f3072c82.jpg)
 
+# CIRCUIT DIAGRAM 2
+![CIRCUIT DIA 2](https://user-images.githubusercontent.com/97503694/162154446-274f98d3-9892-46b9-9605-d47859c7a390.jpeg)
 
 
 # MORPHOLOGICAL CHART 
 ![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/IMG_20220331_111047.jpg?raw=true)
+
+# FLOWCHART
+![flowchart](https://user-images.githubusercontent.com/97503694/162152725-3eff8053-212c-4b47-ba41-d0697e80b9d8.jpeg)
+
+# BLOCK DIAGRAM
+![BLOCK DIAGRAM](https://user-images.githubusercontent.com/97503694/162153878-bcfab473-15fb-4230-9460-7cc4e0017e05.jpeg)
+
+
 
 
 
