@@ -7,7 +7,7 @@ Welcome to the G11-Repository wiki!
 |-----|---------|------|----------------------------|
 | 1. | Should machine be automatic or manual? | The machine should be semi-automatic| Objective | 
 | 2. | Should machine be fixed or portable? | It should be portable | Objective |
-| 3. | What is your budget? | under Rs.1500 | Constraint | 
+| 3. | What is your budget? | under Rs.2500 | Constraint | 
 | 4. | What is the dimension of the machine ? | 2 CUBIC feet | Constraint | 
 | 5. | How many cups should it crush at a time ? | It should crush 1 cup at a time | Constraint |
 | 6. | Should it contain storage for crushed cups ? | Yes, it should | Function |
