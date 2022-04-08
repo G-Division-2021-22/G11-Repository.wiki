@@ -2,7 +2,8 @@
 # FUNCTION TREE
  ### Fig: FUNCTION TREE
 
-![function Tree](https://user-images.githubusercontent.com/97503694/151596284-2300ca96-caae-46ed-9736-a6f9503cadb6.jpg)
+<img width="294" alt="new fuc tree" src="https://user-images.githubusercontent.com/98951644/162367926-53505329-82a8-4524-a2e7-baef3900244c.png">
+
 # FUNCTION CLUSTERING
 ![](https://github.com/G-Division-2021-22/G11-Repository/blob/main/SUDEEP%20FUNCTION%20TREE.png?raw=true)
 
