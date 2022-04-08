@@ -48,12 +48,12 @@ machine should also be battery operated so that it can work in absence of electr
 ### Table 1.4: constraint table
 | SLNO | constraint |
 |------|-----------|
-| 1. | Cost under Rs.1500 | 
+| 1. | Cost under Rs.2500 | 
 | 2. | Dimension of 2 cubic feet|
 | 3. | 1 cup to be crushed at once |
 
 # Problem definition version 1.2 
-Design a semi automatic cup crushing machine which is able to do accurate and hygienic crushing process, it should be portable, user friendly, the dimension of machine should be 2 cubic feet machine should also be battery operated so that it can work in absence of electricity, it should be made under a cost of Rs 1500 and should crush 1 cup at once.
+Design a semi automatic cup crushing machine which is able to do accurate and hygienic crushing process, it should be portable, user friendly, the dimension of machine should be 2 cubic feet machine should also be battery operated so that it can work in absence of electricity, it should be made under a cost of Rs 2500 and should crush 1 cup at once.
 
 # 1.5 Establish Function
 ### Table 1.5 : Function table
@@ -75,11 +75,11 @@ Design a semi automatic cup crushing machine which is able to do accurate and hy
 
 
 # Problem definition version 1.3
-Design a semi automatic cup crushing machine which is able to do accurate and hygienic crushing process, it should be portable, user friendly, the dimension of machine should be 2 cubic feet machine should also be battery operated so that it can work in absence of electricity, it should be made under a cost of Rs 1500 and should crush 1 cups at once, should have storage for crushed cups and should indicate after crushing.
+Design a semi automatic cup crushing machine which is able to do accurate and hygienic crushing process, it should be portable, user friendly, the dimension of machine should be 2 cubic feet machine should also be battery operated so that it can work in absence of electricity, it should be made under a cost of Rs 2500 and should crush 1 cups at once, should have storage for crushed cups and should indicate after crushing.
 
 
 # Problem definition version 1.4 
-Design a Semi-Automatic cup crushing machine which should be portable and user friendly with a dimension of 2 cubic feet. The machine should crush one cup at a time and operate with the help of electricity as well as battery. The cost of the machine should not exceed RS.1500.
+Design a Semi-Automatic cup crushing machine which should be portable and user friendly with a dimension of 2 cubic feet. The machine should crush one cup at a time and operate with the help of electricity as well as battery. The cost of the machine should not exceed RS.2500.
 
 
 
